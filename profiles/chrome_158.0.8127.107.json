@@ -1,0 +1,154 @@
+{
+  "tls": {
+    "record_version": 769,
+    "handshake_version": 771,
+    "cipher_suites": [
+      27242,
+      4865,
+      4866,
+      4867,
+      49195,
+      49199,
+      49196,
+      49200,
+      52393,
+      52392,
+      49171,
+      49172,
+      156,
+      157,
+      47,
+      53
+    ],
+    "compression_methods": "AA==",
+    "extensions": [
+      19018,
+      10,
+      65281,
+      35,
+      65037,
+      27,
+      23,
+      51764,
+      11,
+      16,
+      5,
+      45,
+      17613,
+      4832,
+      43,
+      13,
+      51,
+      18,
+      60138
+    ],
+    "supported_curves": [
+      6682,
+      4588,
+      29,
+      23,
+      24
+    ],
+    "supported_points": "AA==",
+    "alpn_protocols": [
+      "h2",
+      "http/1.1"
+    ],
+    "key_share_groups": [
+      6682,
+      4588,
+      29
+    ],
+    "signature_algorithms": [
+      39578,
+      2308,
+      2309,
+      2310,
+      1027,
+      2052,
+      1025,
+      1283,
+      2053,
+      1281,
+      2054,
+      1537
+    ],
+    "raw_extensions": {
+      "10": "AAoaGhHsAB0AFwAY",
+      "11": "AQA=",
+      "13": "ABiamgkECQUJBgQDCAQEAQUDCAUFAQgGBgE=",
+      "16": "AAwCaDIIaHR0cC8xLjE=",
+      "17613": "AAMCaDI=",
+      "18": null,
+      "19018": null,
+      "23": null,
+      "27": "AgAC",
+      "35": null,
+      "43": "BoqKAwQDAw==",
+      "45": "AQE=",
+      "4832": "AAA=",
+      "5": "AQAAAAA=",
+      "51": "BO0aGgABABHsBMBeoGjxwFptKyWFOXXCtwrfN0v6si7hV0OiYjvEwb0UyWXNBUvAsSKnNKKGtZMAyzTEBZHFd0pTIHGJzJQXbCQtiwbE0Hf7i0HPiaJjXAnPhTpKYnZmarWBBKB/+877sMsnCg3vArp45GX8mS2dWmLMJ1M4CBbDqbROUbEN1kaUWDf402R0xpDhsRrHtVoHQFzwxwrAsFIiq7P7PE9RzJ6/5Uj4VrvO2mQsAxoGAH7b0nPrK12KIG714x9Sl62T65ZIRpO0sVpnKxbN6MvueBaEeCrw8UfppzFeQMrVNzr/VB3HOA98Amar2jsXwcfGFi+5iDiiUbslEgEy1cReE4R0qCUYqraeyVYqZnQOscIf05LVM43Q2LcWpyt94inOgiiyq8OJGEMRmEHMVZTpUQwXIcTyFV2tOANgU2SjdlSV7JB1QxZzIMm0QstECJ90ViUba2N5ysdEQ7816KVner2huK5vAnes2GZE56bbt0jbBQy9qSJnDCIGW3iFBWTo0He/oq1F7CIC66e2ECkrKD0OMSPoknQSwoQkgMRH55FTIoMYdAvc4J7qwpv+0x2zg3NfADlS946SYiNWVH0ER1PehyhhxBfxQ1Qg9hz5a3hsrJrsNlilaciwBDBnWCPXaRxDWZp/pKIcocWwN1joyKCT85zSkz1M1GMmUHYLJl5suETrtpcAwkQnlFps0FpqSLjsqFSjeKUZhXuk5TtOEIU75Ih9EWYYqcBERRi4oHmiBpnZNlXo+KphAmsuYnH21sY0dosch0XFuhR5GXA/N3M9o41u9Hbc9Zmmtik6OhEilz/RpJEpOSdYk4PQNpzN57VujE5Px2bmKT7SCwNsHLDBp01MG755tsV2FZ5QUJU62ohUM4Ny7JPC84RdgoHQesVCl1qzFGioQUl1p4Nf8zozTHPgRxt84j0kVb/rwcFcSr4r6oAB5WKCx3Gio68j9Q4CIMtkKLYM85l79WsprMcIwU7xS6VTlgoYVkWHNB++SnbgepUtnEwi1o58Ck+O+whRlXl9dge/5o8nUEBkV47+MMtlJkfVJSMv5WjwlUSfGGV0oH7g55R5wBKFTFIaOXDLNToDOswg52AxFS0bkG3uiamHoiVfpSBqt539i5Fma7Q6ZMLkKiF1KMTwU6n71BF4R4SsELMcOZ3LQoMv5weaLGg22CDeNmZKVYbmtWWyWlk5RLrxenD9Z2UgaCoBE5TIF7w+0ZrITBmLmRTYB51erEGSuzcDUKsdOx520w1u0Faq3InlFcuXk0ENGCSql5iyUZNI9U3K/IqX0TYwu25EM4p55yVx+LTLPMO4lH0XRaWhsVZ7C4PnOIRa6XbiMKv9k1VT14GfMyF+6S1y1Mv1VM1ZMwjzLMxl2ZsyacRzxKT41brN/MfHCor74FYmOxI4SsrK2y5CXBb5krdSUI3ek34g5czaILhkpcVjYTXCcwS98MCigCazKL3WO6hfYaPj4Bm8gspkG2a0NEEEoE5mxx5tl7fE5K4uYz6lV8v6QsbS9Unw8mwA1wGL8yogMJOGC8w0iPPazozv6oo68+ESF2glM+Om3b8cQKvpbA8QKrApgFabJ7s1Vnvc2khnkZ7uts/DN4utqwCNZdHGQ/9MAB0AIBAdO4tC9UGaEXpPhvSkElKnp1YbVRkT2JPPTU19hlYk",
+      "51764": "ALgFgt8TAgEFgt8TAgYFgt8TAg0Fgt8TAg4Fgt8TAg8Fgt8TAhIFgt8TAhMFgt8TAhQIg5pkjJstAQcIg5pkjJstAQgIg5pkjJstAQkIg5pkjJstAQoIg5pkjJstAQsIg5pkjJstAQwIg5pkjJstAQ0Ig5pkjJstARIIg5pkjJstARME1nkJAQTWeQkEBNZ5CQUE1nkJBgTWeQkHBNZ5CQgE1nkJCgTWeQkLBNZ5CQwE1nkJDQTWeQkP",
+      "60138": "AA==",
+      "65037": "AAABAAEwACAJZrKbjFWLAHSmtJWuPHhtI1Gz+Tzz8xxvafhowmjaYwDws5YJI2TrS6KE1pPigKTg5mWtyGkKZ1SLIjkWYp/mmFKWkil+QpzpZRytp13Xq6si76mYkm9XsAVkOrL3YbKMs9aFkK4iuOIO3oCCS/cSEgzAMF1888jElJRn9N3XFN020AxpwdVb9VJYzUId9CXQkFQYonjDL31Bzloy0mbht9Xba9y3wjotK1YEEyqI12GtXL7BrwPvflilCHi++eGHqRWjGJ5toC7/wurgcSQxv2eMcKJcbXWGalUPy2FJ4EvtoF3GHkLnZQy9s0SboFKTW0EjC5afeR3kOvzNsH6pkJqfGQh+ndPqovZV7NyoVk0I",
+      "65281": "AA=="
+    }
+  },
+  "http2": {
+    "settings": {
+      "1": 65536,
+      "2": 0,
+      "4": 6291456,
+      "6": 262144
+    },
+    "settings_order": [
+      1,
+      2,
+      4,
+      6
+    ],
+    "connection_flow": 15663105,
+    "pseudo_header_order": [
+      ":method",
+      ":authority",
+      ":scheme",
+      ":path"
+    ],
+    "header_order": [
+      "sec-ch-ua",
+      "sec-ch-ua-mobile",
+      "sec-ch-ua-platform",
+      "upgrade-insecure-requests",
+      "user-agent",
+      "accept",
+      "sec-fetch-site",
+      "sec-fetch-mode",
+      "sec-fetch-user",
+      "sec-fetch-dest",
+      "accept-encoding",
+      "accept-language",
+      "priority"
+    ],
+    "captured_headers": {
+      ":authority": "127.0.0.1:46867",
+      ":method": "GET",
+      ":path": "/probe",
+      ":scheme": "https",
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "accept-encoding": "gzip, deflate, br, zstd",
+      "accept-language": "en-US,en;q=0.9",
+      "priority": "u=0, i",
+      "sec-ch-ua": "\"Not.A/Brand\";v=\"24\", \"Chromium\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"Linux\"",
+      "sec-fetch-dest": "document",
+      "sec-fetch-mode": "navigate",
+      "sec-fetch-site": "none",
+      "sec-fetch-user": "?1",
+      "upgrade-insecure-requests": "1",
+      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36"
+    }
+  },
+  "captured_at": "2026-12-07T12:59:49.373734659Z"
+}
